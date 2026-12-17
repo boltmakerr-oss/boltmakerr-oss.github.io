@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PGA ESPORTS — Install Latest Version</title>
+<meta name="description" content="Install the latest PGA ESPORTS app from the official PGA ESPORTS website.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:20px;
+ color:#fff;text-align:center;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+ background:radial-gradient(900px 520px at 50% -10%,#4a0f22 0%,transparent 62%),
+ radial-gradient(700px 420px at 85% 110%,#0d2148 0%,transparent 60%),
+ linear-gradient(160deg,#14060e,#04040f 72%)}
+.card{width:100%;max-width:410px;border-radius:30px;padding:36px 24px 30px;
+ background:linear-gradient(160deg,#1d0b16,#0a0a1e);border:2px solid #ff2d55;
+ box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 42px rgba(255,45,85,.4)}
+.logo{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #ffb300;
+ box-shadow:0 0 28px rgba(255,179,0,.85)}
+h1{margin:18px 0 4px;font-size:clamp(26px,7.4vw,34px);letter-spacing:1.5px}
+h1 .red{color:#ff2d55;text-shadow:0 0 20px rgba(255,45,85,.9)}
+.tag{color:#9fb4d8;font-weight:800;letter-spacing:3px;font-size:12px}
+p{color:#ffd7de;font-weight:600;line-height:1.55;margin:16px 0 4px}
+.btn{display:block;width:100%;margin:24px 0 6px;padding:18px 14px;border-radius:999px;
+ background:linear-gradient(135deg,#2ee66b,#00b84f);color:#04150a;font-weight:900;
+ font-size:20px;text-decoration:none;box-shadow:0 12px 28px rgba(0,200,90,.5)}
+.steps{text-align:left;margin:22px auto 0;max-width:330px;color:#c9d6f2;
+ font-weight:600;line-height:1.7;font-size:15px}
+.steps b{color:#ffb300}
+.small{margin-top:20px;font-size:13px;color:#8fa3c8;font-weight:600;line-height:1.55}
+.small a{color:#ffb300}
+#st{color:#7dffb0;font-weight:800;font-size:14px;margin-top:12px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="card">
+ <img class="logo" src="https://pgaesports.pages.dev/eagle-640.jpg?v=2" alt="PGA ESPORTS eagle logo">
+ <h1>PGA <span class="red">ESPORTS</span></h1>
+ <div class="tag">LATEST VERSION INSTALL</div>
+ <p>Ye PGA ESPORTS ki apni official install page hai. Neeche wala button dabate hi
+    asal app file <b>PGA-ESPORTS.apk</b> hamari website
+    <b>pgaesports.pages.dev</b> se download hogi.</p>
+ <a class="btn" id="dl" href="https://pgaesports.pages.dev/PGA-ESPORTS.apk">📲 Install Karo — PGA-ESPORTS.apk</a>
+ <div id="st"></div>
+ <div class="steps">
+  <b>1.</b> Upar Install Karo dabao, file Downloads me utregi.<br>
+  <b>2.</b> Download pura hone par phone ki notification me <b>Open</b> dabao.<br>
+  <b>3.</b> Installer screen par <b>Install</b> dabao. Phone "unknown apps"
+      ki permission mange to Chrome ke liye Allow kar do.<br>
+  <b>4.</b> App kholo — account, booking aur data waisa hi milega.
+ </div>
+ <p class="small">Website: <a href="https://pgaesports.pages.dev/">pgaesports.pages.dev</a><br>
+    Account aur data server par safe hai, update se kuch nahi udta.</p>
+</div>
+<script>
+/* App ke andar se aaye ho to Chrome ab khul chuka hai; download apne aap
+   shuru kar do taaki ek aur tap na lage. Button phir bhi wahi rahega,
+   download na chale to haath se dabane par pakka chalega. */
+(function(){
+ var st=document.getElementById('st');
+ if(/[?&]auto=1/.test(location.search)){
+  st.textContent='⬇️ Download shuru ho raha hai… notification me download dikhega. Na dikhe to upar Install Karo dabao.';
+  setTimeout(function(){
+   window.location.href='https://pgaesports.pages.dev/PGA-ESPORTS.apk';
+  },700);
+ }
+})();
+</script>
+</body>
+</html>
